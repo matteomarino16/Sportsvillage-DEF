@@ -360,7 +360,7 @@ button {
   align-items: center;
   padding-top: calc(var(--header-h) + 32px);
   padding-bottom: 56px;
-  background-image: url("pchero.png");
+  background-image: url("pchero.jpg");
   background-size: cover;
   background-position: center;
   isolation: isolate;
@@ -1543,7 +1543,7 @@ button {
   }
 
   .hero {
-    background-image: url("mobilehero.png");
+    background-image: url("mobilehero.jpg");
     background-position: 50% 35%;
   }
 

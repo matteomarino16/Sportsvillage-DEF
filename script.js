@@ -173,7 +173,7 @@ const galleryData = galleryItems
   .map((btn) => $("img", btn))
   .filter(Boolean)
   .map((img) => ({
-    src: img.currentSrc || img.getAttribute("src") || "",
+    src: img.getAttribute("data-full") || img.currentSrc || img.getAttribute("src") || "",
     alt: img.getAttribute("alt") || "",
   }))
   .filter((x) => x.src);
