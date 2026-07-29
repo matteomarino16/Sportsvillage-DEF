@@ -1,0 +1,623 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="SportsVillage: piscina, relax, sport e bar/ristorante. Un’esperienza da resort moderno, in una landing premium con stile Liquid Glass."
+    />
+    <title>SportsVillage • Piscina, Bar & Ristorante</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;600&family=Syne:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <a class="skip-link" href="#contenuto">Vai al contenuto</a>
+
+    <!-- Header -->
+    <header class="header" data-header>
+      <div class="container header__inner">
+        <a class="brand" href="#home" aria-label="SportsVillage - Home">
+          <img class="brand__logo" src="logotype.png" alt="SportsVillage" />
+        </a>
+
+        <nav class="nav nav--desktop" aria-label="Menu principale">
+          <a class="nav__link" href="#home">Home</a>
+          <a class="nav__link" href="#chi-siamo">Chi siamo</a>
+          <a class="nav__link" href="#servizi">Servizi</a>
+          <a class="nav__link" href="#prezzi">Prezzi Piscina</a>
+          <a class="nav__link" href="#contatti">Contatti</a>
+          <a class="nav__link" href="#galleria">Galleria</a>
+        </nav>
+
+        <button class="hamburger" type="button" aria-label="Apri menu" aria-expanded="false" data-menu-button>
+          <span class="sr-only">Apri menu</span>
+          <span class="hamburger__bar hamburger__bar--1" aria-hidden="true"></span>
+          <span class="hamburger__bar hamburger__bar--2" aria-hidden="true"></span>
+          <span class="hamburger__bar hamburger__bar--3" aria-hidden="true"></span>
+        </button>
+      </div>
+
+      <div class="mobile-menu" data-mobile-menu aria-hidden="true">
+        <nav class="mobile-menu__panel" aria-label="Menu mobile">
+          <a class="mobile-menu__link" href="#home" data-close-menu>Home</a>
+          <a class="mobile-menu__link" href="#chi-siamo" data-close-menu>Chi siamo</a>
+          <a class="mobile-menu__link" href="#servizi" data-close-menu>Servizi</a>
+          <a class="mobile-menu__link" href="#prezzi" data-close-menu>Prezzi Piscina</a>
+          <a class="mobile-menu__link" href="#contatti" data-close-menu>Contatti</a>
+          <a class="mobile-menu__link" href="#galleria" data-close-menu>Galleria</a>
+          <a class="mobile-menu__cta btn btn--primary" href="#contatti" data-close-menu>Contattaci</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenuto">
+      <!-- Hero -->
+      <section class="hero" id="home" aria-label="Hero SportsVillage">
+        <div class="hero__overlay" aria-hidden="true"></div>
+        <div class="container hero__content">
+          <div class="hero__text reveal">
+            <img class="hero__logo" src="logotype.png" alt="SportsVillage" />
+            <h1 class="hero__tagline">Dove tornare è naturale</h1>
+
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="#chi-siamo">Scopri di più</a>
+              <a class="btn btn--ghost" href="#contatti">Contattaci</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Chi Siamo -->
+      <section class="section" id="chi-siamo" aria-label="Chi siamo">
+        <div class="container">
+          <div class="section__head reveal">
+            <h2 class="section__title">Chi siamo</h2>
+            <p class="section__kicker">
+              Atmosfera resort, attenzione ai dettagli e una qualità che si sente.
+            </p>
+          </div>
+
+          <div class="about">
+            <div class="about__media reveal">
+              <img
+                class="about__image"
+                src="chisiamo.jpg"
+                alt="Piscina moderna con atmosfera rilassante"
+                loading="lazy"
+              />
+            </div>
+
+            <div class="about__card glass reveal">
+              <h3 class="about__title">Relax, sport e famiglia</h3>
+              <p class="about__text">
+                SportsVillage è un centro sportivo pensato per chi cerca <strong>benessere</strong>,
+                <strong>energia</strong> e <strong>comfort</strong>. La nostra piscina è il cuore
+                dell’esperienza: un luogo dove allenarsi, rilassarsi e ritrovare il proprio ritmo.
+              </p>
+              <p class="about__text">
+                Completa la giornata con il nostro <strong>bar</strong> e <strong>ristorante</strong>:
+                un ambiente luminoso, accogliente e curato, ideale per una pausa informale o un
+                momento speciale.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Servizi -->
+      <section class="section section--dense" id="servizi" aria-label="Servizi">
+        <div class="container">
+          <div class="section__head reveal">
+            <h2 class="section__title">Servizi</h2>
+            <p class="section__kicker">Tutto quello che serve per vivere una giornata completa.</p>
+          </div>
+
+          <div class="grid grid--services">
+            <article class="card glass liquid reveal">
+              <div class="card__icon" aria-hidden="true">🏊</div>
+              <h3 class="card__title">Piscina</h3>
+              <p class="card__text">Spazi puliti, acqua controllata e comfort da resort.</p>
+            </article>
+
+            <article class="card glass liquid reveal">
+              <div class="card__icon" aria-hidden="true">🍹</div>
+              <h3 class="card__title">Bar</h3>
+              <p class="card__text">Cocktail, caffetteria e snack selezionati per ogni momento.</p>
+            </article>
+
+            <article class="card glass liquid reveal">
+              <div class="card__icon" aria-hidden="true">🍽️</div>
+              <h3 class="card__title">Ristorante</h3>
+              <p class="card__text">Cucina contemporanea, leggera e curata, perfetta dopo lo sport.</p>
+            </article>
+
+            <article class="card glass liquid reveal">
+              <div class="card__icon" aria-hidden="true">☀️</div>
+              <h3 class="card__title">Solarium</h3>
+              <p class="card__text">Spazi luminosi e riservati, per rallentare davvero.</p>
+            </article>
+
+            <article class="card glass liquid reveal">
+              <div class="card__icon" aria-hidden="true">🚿</div>
+              <h3 class="card__title">Spogliatoi</h3>
+              <p class="card__text">Docce e aree dedicate, ordine e igiene senza compromessi.</p>
+            </article>
+
+            <article class="card glass liquid reveal">
+              <div class="card__icon" aria-hidden="true">🫧</div>
+              <h3 class="card__title">Idromassaggio</h3>
+              <p class="card__text">Una pausa rigenerante: bolle, acqua e relax profondo.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Prezzi Piscina -->
+      <section class="section" id="prezzi" aria-label="Prezzi piscina">
+        <div class="container">
+          <div class="section__head reveal">
+            <h2 class="section__title">Prezzi Piscina</h2>
+            <p class="section__kicker">Tariffe e abbonamenti: chiari, semplici, premium.</p>
+          </div>
+
+          <div class="pricing">
+            <div class="pricing__tariffe glass reveal">
+              <div class="pricing__head">
+                <h3 class="pricing__title">Tariffe</h3>
+                <div class="pricing__meta">Adulti • Bambini 4/10</div>
+              </div>
+
+              <div class="pricing-table" role="table" aria-label="Tariffe piscina">
+                <div class="pricing-table__row pricing-table__row--head" role="row">
+                  <div class="pricing-table__cell" role="columnheader">Voce</div>
+                  <div class="pricing-table__cell pricing-table__cell--right" role="columnheader">Adulti</div>
+                  <div class="pricing-table__cell pricing-table__cell--right" role="columnheader">Bambini 4/10</div>
+                </div>
+
+                <div class="pricing-table__row" role="row">
+                  <div class="pricing-table__cell" role="cell">Intera giornata feriale</div>
+                  <div class="pricing-table__cell pricing-table__cell--right" role="cell">€20</div>
+                  <div class="pricing-table__cell pricing-table__cell--right" role="cell">€15</div>
+                </div>
+
+                <div class="pricing-table__row" role="row">
+                  <div class="pricing-table__cell" role="cell">Mezza giornata feriale</div>
+                  <div class="pricing-table__cell pricing-table__cell--right" role="cell">€15</div>
+                  <div class="pricing-table__cell pricing-table__cell--right" role="cell">€10</div>
+                </div>
+
+                <div class="pricing-table__row" role="row">
+                  <div class="pricing-table__cell" role="cell">Ingresso 3 ore feriale</div>
+                  <div class="pricing-table__cell pricing-table__cell--right" role="cell">€10</div>
+                  <div class="pricing-table__cell pricing-table__cell--right" role="cell">€5</div>
+                </div>
+
+                <div class="pricing-table__row" role="row">
+                  <div class="pricing-table__cell" role="cell">Intera giornata prefestivi &amp; festivi</div>
+                  <div class="pricing-table__cell pricing-table__cell--right" role="cell">€25</div>
+                  <div class="pricing-table__cell pricing-table__cell--right" role="cell">€20</div>
+                </div>
+
+                <div class="pricing-table__row" role="row">
+                  <div class="pricing-table__cell" role="cell">Mezza giornata prefestivi &amp; festivi</div>
+                  <div class="pricing-table__cell pricing-table__cell--right" role="cell">€20</div>
+                  <div class="pricing-table__cell pricing-table__cell--right" role="cell">€15</div>
+                </div>
+              </div>
+
+              <a class="btn btn--primary pricing__cta" href="#contatti">Richiedi disponibilità</a>
+            </div>
+
+            <div class="pricing__abbonamenti reveal">
+              <div class="pricing__head pricing__head--stack">
+                <h3 class="pricing__title">Abbonamenti</h3>
+                <div class="pricing__meta">10 ingressi • solo feriali</div>
+              </div>
+
+              <div class="pricing-cards">
+                <article class="price glass liquid">
+                  <header class="price__head">
+                    <h4 class="price__title">Business</h4>
+                    <div class="price__note">10:00–13:00 • 13:00–16:00 • 16:00–19:00</div>
+                  </header>
+                  <div class="price__duo">
+                    <div class="price__box glass-soft">
+                      <div class="price__box-label">Adulti</div>
+                      <div class="price__box-amount">€90</div>
+                    </div>
+                    <div class="price__box glass-soft">
+                      <div class="price__box-label">Bambini 4/10</div>
+                      <div class="price__box-amount">€45</div>
+                    </div>
+                  </div>
+                  <a class="btn btn--ghost price__cta" href="#contatti">Info</a>
+                </article>
+
+                <article class="price glass liquid">
+                  <header class="price__head">
+                    <h4 class="price__title">Singoli feriali • Mezza giornata</h4>
+                    <div class="price__note">10 ingressi</div>
+                  </header>
+                  <div class="price__duo">
+                    <div class="price__box glass-soft">
+                      <div class="price__box-label">Adulti</div>
+                      <div class="price__box-amount">€120</div>
+                    </div>
+                    <div class="price__box glass-soft">
+                      <div class="price__box-label">Bambini 4/10</div>
+                      <div class="price__box-amount">€80</div>
+                    </div>
+                  </div>
+                  <a class="btn btn--ghost price__cta" href="#contatti">Info</a>
+                </article>
+
+                <article class="price glass liquid">
+                  <header class="price__head">
+                    <h4 class="price__title">Singoli feriali • Intera giornata</h4>
+                    <div class="price__note">10 ingressi</div>
+                  </header>
+                  <div class="price__duo">
+                    <div class="price__box glass-soft">
+                      <div class="price__box-label">Adulti</div>
+                      <div class="price__box-amount">€160</div>
+                    </div>
+                    <div class="price__box glass-soft">
+                      <div class="price__box-label">Bambini 4/10</div>
+                      <div class="price__box-amount">€120</div>
+                    </div>
+                  </div>
+                  <a class="btn btn--ghost price__cta" href="#contatti">Info</a>
+                </article>
+              </div>
+            </div>
+          </div>
+
+          <div class="family-pass glass liquid reveal" aria-label="Family club pass">
+            <div class="family-pass__head">
+              <h3 class="family-pass__title">Family Club Pass</h3>
+              <div class="family-pass__meta">10 ingressi • solo feriali</div>
+            </div>
+
+            <div class="family-pass__grid">
+              <article class="family-card glass-soft">
+                <h4 class="family-card__title">2 adulti + 1 bambino</h4>
+                <div class="family-card__prices">
+                  <div class="family-card__price">
+                    <span class="family-card__label">Mezza</span>
+                    <span class="family-card__amount">€220</span>
+                  </div>
+                  <div class="family-card__price">
+                    <span class="family-card__label">Intera</span>
+                    <span class="family-card__amount">€440</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="family-card glass-soft">
+                <h4 class="family-card__title">2 adulti + 2 bambini</h4>
+                <div class="family-card__prices">
+                  <div class="family-card__price">
+                    <span class="family-card__label">Mezza</span>
+                    <span class="family-card__amount">€280</span>
+                  </div>
+                  <div class="family-card__price">
+                    <span class="family-card__label">Intera</span>
+                    <span class="family-card__amount">€560</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="family-card glass-soft">
+                <h4 class="family-card__title">2 adulti + 3 bambini</h4>
+                <div class="family-card__prices">
+                  <div class="family-card__price">
+                    <span class="family-card__label">Mezza</span>
+                    <span class="family-card__amount">€340</span>
+                  </div>
+                  <div class="family-card__price">
+                    <span class="family-card__label">Intera</span>
+                    <span class="family-card__amount">€680</span>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <a class="btn btn--primary family-pass__cta" href="#contatti">Contattaci</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Social -->
+      <section class="section section--dense" id="social" aria-label="Social">
+        <div class="container">
+          <div class="section__head reveal">
+            <h2 class="section__title">Social</h2>
+            <p class="section__kicker">Rimani in contatto: aggiornamenti, messaggi rapidi e posizione.</p>
+          </div>
+
+          <div class="social-grid">
+            <a class="social-logo reveal" href="https://wa.me/393336557335" target="_blank" rel="noreferrer" aria-label="WhatsApp">
+              <span class="sr-only">WhatsApp</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M12.02 2C6.49 2 2 6.48 2 12c0 1.77.47 3.5 1.36 5.02L2 22l5.12-1.33A9.98 9.98 0 0 0 12.02 22C17.53 22 22 17.52 22 12S17.53 2 12.02 2Zm5.83 14.52c-.24.7-1.38 1.33-1.9 1.4-.5.06-1.12.09-1.81-.11-.42-.13-.97-.31-1.67-.62-2.94-1.28-4.86-4.42-5.01-4.62-.15-.2-1.2-1.6-1.2-3.06 0-1.47.76-2.2 1.03-2.5.27-.3.6-.38.8-.38h.57c.18 0 .43-.07.67.51.24.58.82 2 0 2.13-.17.03-.36.15-.55.37-.17.2-.37.45-.17.8.2.35.88 1.45 1.9 2.35 1.31 1.15 2.42 1.5 2.77 1.67.35.17.55.15.76-.09.2-.24.87-1.02 1.1-1.37.23-.35.47-.29.78-.18.32.11 2 .94 2.35 1.1.35.18.58.26.67.4.09.15.09.81-.14 1.51Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </a>
+
+            <a class="social-logo reveal" href="#" target="_blank" rel="noreferrer" aria-label="Facebook">
+              <span class="sr-only">Facebook</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M22 12.06C22 6.5 17.52 2 11.98 2 6.43 2 2 6.5 2 12.06 2 17.08 5.66 21.24 10.44 22v-7.03H7.9v-2.91h2.54V9.85c0-2.52 1.49-3.92 3.77-3.92 1.1 0 2.25.2 2.25.2v2.47h-1.27c-1.24 0-1.63.78-1.63 1.57v1.89h2.77l-.44 2.91h-2.33V22C18.34 21.24 22 17.08 22 12.06Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </a>
+
+            <a class="social-logo reveal" href="#" target="_blank" rel="noreferrer" aria-label="Instagram">
+              <span class="sr-only">Instagram</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M7.5 2h9A5.5 5.5 0 0 1 22 7.5v9A5.5 5.5 0 0 1 16.5 22h-9A5.5 5.5 0 0 1 2 16.5v-9A5.5 5.5 0 0 1 7.5 2Zm9 2h-9A3.5 3.5 0 0 0 4 7.5v9A3.5 3.5 0 0 0 7.5 20h9a3.5 3.5 0 0 0 3.5-3.5v-9A3.5 3.5 0 0 0 16.5 4Zm-4.5 3.2a4.8 4.8 0 1 1 0 9.6 4.8 4.8 0 0 1 0-9.6Zm0 2a2.8 2.8 0 1 0 0 5.6 2.8 2.8 0 0 0 0-5.6ZM17.6 6.3a1.1 1.1 0 1 1 0 2.2 1.1 1.1 0 0 1 0-2.2Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </a>
+
+            <a
+              class="social-logo reveal"
+              href="https://www.google.com/maps/search/?api=1&query=Via%20Vado%20Pescina%2C%2024%2C%2003039%20Sora%20FR"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="Google Maps"
+            >
+              <span class="sr-only">Google Maps</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M12 2c-3.86 0-7 3.14-7 7 0 5.2 7 13 7 13s7-7.8 7-13c0-3.86-3.14-7-7-7Zm0 9.7A2.7 2.7 0 1 1 12 6.3a2.7 2.7 0 0 1 0 5.4Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contatti -->
+      <section class="section section--dense" id="contatti" aria-label="Contatti e mappa">
+        <div class="container">
+          <div class="section__head reveal">
+            <h2 class="section__title">Contatti</h2>
+            <p class="section__kicker">
+              Scrivici per disponibilità e abbonamenti. Ti rispondiamo rapidamente.
+            </p>
+          </div>
+
+          <div class="contacts">
+            <div class="contacts__map reveal">
+              <div class="map glass">
+                <iframe
+                  title="Mappa SportsVillage"
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                  src="https://www.google.com/maps?q=Via%20Vado%20Pescina%2C%2024%2C%2003039%20Sora%20FR&z=15&output=embed"
+                ></iframe>
+              </div>
+            </div>
+
+            <div class="contacts__info reveal">
+              <div class="info-card glass liquid">
+                <h3 class="info-card__title">SportsVillage</h3>
+                <dl class="info-list">
+                  <div class="info-list__row">
+                    <dt>Indirizzo</dt>
+                    <dd>Via Vado Pescina, 24, 03039 Sora (FR)</dd>
+                  </div>
+                  <div class="info-list__row">
+                    <dt>Telefono</dt>
+                    <dd><a href="tel:+393336557335">333 655 7335</a></dd>
+                  </div>
+                  <div class="info-list__row">
+                    <dt>Email</dt>
+                    <dd><a href="mailto:info@sportsvillage.it">info@sportsvillage.it</a></dd>
+                  </div>
+                  <div class="info-list__row">
+                    <dt>Orari</dt>
+                    <dd>Lun–Dom • 09:00 – 19:00</dd>
+                  </div>
+                </dl>
+
+                <div class="info-card__actions">
+                  <a class="btn btn--ghost" href="https://wa.me/393336557335" target="_blank" rel="noreferrer">
+                    WhatsApp
+                  </a>
+                  <a class="btn btn--primary" href="tel:+393336557335">Chiama ora</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-wrap glass reveal">
+            <h3 class="form-wrap__title">Invia una richiesta</h3>
+ 
+            <form class="form" data-contact-form>
+              <div class="form__grid">
+                <label class="field">
+                  <span class="field__label">Nome</span>
+                  <input class="field__input" name="nome" autocomplete="given-name" required />
+                </label>
+
+                <label class="field">
+                  <span class="field__label">Cognome</span>
+                  <input class="field__input" name="cognome" autocomplete="family-name" required />
+                </label>
+
+                <label class="field">
+                  <span class="field__label">Email</span>
+                  <input class="field__input" type="email" name="email" autocomplete="email" required />
+                </label>
+
+                <label class="field">
+                  <span class="field__label">Telefono</span>
+                  <input class="field__input" type="tel" name="telefono" autocomplete="tel" />
+                </label>
+
+                <label class="field field--full">
+                  <span class="field__label">Messaggio</span>
+                  <textarea class="field__input field__textarea" name="messaggio" rows="4" required></textarea>
+                </label>
+              </div>
+
+              <div class="form__footer">
+                <button class="btn btn--primary" type="submit">Invia richiesta</button>
+                <div class="form__hint">Risposta rapida • Eventi • Abbonamenti • Info piscina</div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- Galleria -->
+      <section class="section" id="galleria" aria-label="Galleria fotografica">
+        <div class="container">
+          <div class="section__head reveal">
+            <h2 class="section__title">Galleria</h2>
+            <p class="section__kicker">
+              Uno sguardo alla nostra atmosfera: luce, acqua e dettagli premium.
+            </p>
+          </div>
+
+          <div class="gallery" data-gallery>
+            <button class="gallery__item reveal" type="button" data-lightbox-item data-index="0">
+              <img
+                src="galleria/02.jpg"
+                alt="Galleria SportsVillage 01"
+                loading="lazy"
+              />
+            </button>
+            <button class="gallery__item reveal" type="button" data-lightbox-item data-index="1">
+              <img
+                src="galleria/04.jpg"
+                alt="Galleria SportsVillage 02"
+                loading="lazy"
+              />
+            </button>
+            <button class="gallery__item reveal" type="button" data-lightbox-item data-index="2">
+              <img
+                src="galleria/18.jpg"
+                alt="Galleria SportsVillage 03"
+                loading="lazy"
+              />
+            </button>
+            <button class="gallery__item reveal" type="button" data-lightbox-item data-index="3">
+              <img
+                src="galleria/19.jpg"
+                alt="Galleria SportsVillage 04"
+                loading="lazy"
+              />
+            </button>
+            <button class="gallery__item reveal" type="button" data-lightbox-item data-index="4">
+              <img
+                src="galleria/20.jpg"
+                alt="Galleria SportsVillage 05"
+                loading="lazy"
+              />
+            </button>
+            <button class="gallery__item reveal" type="button" data-lightbox-item data-index="5">
+              <img
+                src="galleria/21.jpg"
+                alt="Galleria SportsVillage 06"
+                loading="lazy"
+              />
+            </button>
+            <button class="gallery__item reveal" type="button" data-lightbox-item data-index="6">
+              <img
+                src="galleria/22.jpg"
+                alt="Galleria SportsVillage 07"
+                loading="lazy"
+              />
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Lightbox -->
+    <div class="lightbox" data-lightbox aria-hidden="true" role="dialog" aria-label="Galleria in primo piano">
+      <div class="lightbox__backdrop" data-lightbox-close></div>
+      <div class="lightbox__panel glass">
+        <button class="lightbox__close btn btn--ghost" type="button" data-lightbox-close aria-label="Chiudi">
+          Chiudi
+        </button>
+
+        <button class="lightbox__nav lightbox__nav--prev" type="button" data-lightbox-prev aria-label="Immagine precedente">
+          ‹
+        </button>
+        <figure class="lightbox__figure">
+          <img class="lightbox__img" data-lightbox-img alt="" />
+          <figcaption class="lightbox__caption" data-lightbox-caption></figcaption>
+        </figure>
+        <button class="lightbox__nav lightbox__nav--next" type="button" data-lightbox-next aria-label="Immagine successiva">
+          ›
+        </button>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer" aria-label="Footer">
+      <div class="container footer__grid">
+        <div class="footer__brand">
+          <div class="brand brand--footer">
+            <img class="brand__logo brand__logo--footer" src="logotype.png" alt="SportsVillage" />
+          </div>
+          <p class="footer__tagline">Piscina • Bar • Ristorante • Idromassaggio</p>
+        </div>
+
+        <div class="footer__col">
+          <h4 class="footer__title">Menu rapido</h4>
+          <a href="#chi-siamo">Chi siamo</a>
+          <a href="#servizi">Servizi</a>
+          <a href="#prezzi">Prezzi</a>
+          <a href="#contatti">Contatti</a>
+        </div>
+
+        <div class="footer__col">
+          <h4 class="footer__title">Contatti</h4>
+          <a href="tel:+393336557335">333 655 7335</a>
+          <a href="mailto:info@sportsvillage.it">info@sportsvillage.it</a>
+          <span class="footer__meta">Via Vado Pescina, 24, Sora (FR)</span>
+        </div>
+
+        <div class="footer__col">
+          <h4 class="footer__title">Social</h4>
+          <a href="#" aria-label="Facebook">Facebook</a>
+          <a href="#" aria-label="Instagram">Instagram</a>
+          <a href="https://wa.me/393336557335" target="_blank" rel="noreferrer" aria-label="WhatsApp">
+            WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <div class="container footer__bottom">
+        <span>© <span data-year></span> SportsVillage. Tutti i diritti riservati.</span>
+        <span class="footer__by">
+          Web by
+          <a href="https://www.instagram.com/_matteomarino/" target="_blank" rel="noreferrer">Matteo Marino</a>
+        </span>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
