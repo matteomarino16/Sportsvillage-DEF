@@ -7,6 +7,33 @@
       name="description"
       content="SportsVillage: piscina, relax, sport e bar/ristorante. Un’esperienza da resort moderno, in una landing premium con stile Liquid Glass."
     />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#071733" />
+    <meta name="author" content="SportsVillage" />
+    <link rel="canonical" href="https://sportsvillage.it/" />
+
+    <link rel="icon" href="favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" href="favicon.png" />
+    <link rel="apple-touch-icon" href="favicon.png" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="it_IT" />
+    <meta property="og:site_name" content="SportsVillage" />
+    <meta property="og:title" content="SportsVillage • Piscina, Bar & Ristorante" />
+    <meta
+      property="og:description"
+      content="Piscina, relax, sport e bar/ristorante a Sora (FR). Un’esperienza da resort moderno con stile premium."
+    />
+    <meta property="og:url" content="https://sportsvillage.it/" />
+    <meta property="og:image" content="https://sportsvillage.it/pchero.png" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="SportsVillage • Piscina, Bar & Ristorante" />
+    <meta
+      name="twitter:description"
+      content="Piscina, relax, sport e bar/ristorante a Sora (FR). Un’esperienza da resort moderno con stile premium."
+    />
+    <meta name="twitter:image" content="https://sportsvillage.it/pchero.png" />
     <title>SportsVillage • Piscina, Bar & Ristorante</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -17,6 +44,27 @@
     />
 
     <link rel="stylesheet" href="style.css" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SportsActivityLocation",
+        "name": "SportsVillage",
+        "url": "https://sportsvillage.it/",
+        "telephone": "+39 333 655 7335",
+        "email": "info@sportsvillage.it",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Via Vado Pescina, 24",
+          "addressLocality": "Sora",
+          "addressRegion": "FR",
+          "postalCode": "03039",
+          "addressCountry": "IT"
+        },
+        "openingHours": "Mo-Su 09:00-19:00",
+        "image": "https://sportsvillage.it/pchero.png"
+      }
+    </script>
   </head>
 
   <body>
@@ -26,7 +74,7 @@
     <header class="header" data-header>
       <div class="container header__inner">
         <a class="brand" href="#home" aria-label="SportsVillage - Home">
-          <img class="brand__logo" src="logotype.png" alt="SportsVillage" />
+          <img class="brand__logo" src="logotype.png" alt="SportsVillage" decoding="async" fetchpriority="high" />
         </a>
 
         <nav class="nav nav--desktop" aria-label="Menu principale">
@@ -65,7 +113,7 @@
         <div class="hero__overlay" aria-hidden="true"></div>
         <div class="container hero__content">
           <div class="hero__text reveal">
-            <img class="hero__logo" src="logotype.png" alt="SportsVillage" />
+            <img class="hero__logo" src="logotype.png" alt="SportsVillage" decoding="async" fetchpriority="high" />
             <h1 class="hero__tagline">Dove tornare è naturale</h1>
 
             <div class="hero__actions">
@@ -82,8 +130,7 @@
           <div class="section__head reveal">
             <h2 class="section__title">Chi siamo</h2>
             <p class="section__kicker">
-              Atmosfera resort, attenzione ai dettagli e una qualità che si sente.
-            </p>
+             </p>
           </div>
 
           <div class="about">
@@ -93,6 +140,7 @@
                 src="chisiamo.jpg"
                 alt="Piscina moderna con atmosfera rilassante"
                 loading="lazy"
+                decoding="async"
               />
             </div>
 
@@ -166,7 +214,7 @@
         <div class="container">
           <div class="section__head reveal">
             <h2 class="section__title">Prezzi Piscina</h2>
-            <p class="section__kicker">Tariffe e abbonamenti: chiari, semplici, premium.</p>
+            <p class="section__kicker">Tariffe e abbonamenti.</p>
           </div>
 
           <div class="pricing">
@@ -341,7 +389,7 @@
         <div class="container">
           <div class="section__head reveal">
             <h2 class="section__title">Social</h2>
-            <p class="section__kicker">Rimani in contatto: aggiornamenti, messaggi rapidi e posizione.</p>
+            <p class="section__kicker"></p>
           </div>
 
           <div class="social-grid">
@@ -481,7 +529,7 @@
 
               <div class="form__footer">
                 <button class="btn btn--primary" type="submit">Invia richiesta</button>
-                <div class="form__hint">Risposta rapida • Eventi • Abbonamenti • Info piscina</div>
+                <div class="form__hint"></div>
               </div>
             </form>
           </div>
@@ -494,7 +542,7 @@
           <div class="section__head reveal">
             <h2 class="section__title">Galleria</h2>
             <p class="section__kicker">
-              Uno sguardo alla nostra atmosfera: luce, acqua e dettagli premium.
+              Uno sguardo alla nostra atmosfera.
             </p>
           </div>
 
@@ -504,6 +552,8 @@
                 src="galleria/02.jpg"
                 alt="Galleria SportsVillage 01"
                 loading="lazy"
+                decoding="async"
+                fetchpriority="low"
               />
             </button>
             <button class="gallery__item reveal" type="button" data-lightbox-item data-index="1">
@@ -511,6 +561,8 @@
                 src="galleria/04.jpg"
                 alt="Galleria SportsVillage 02"
                 loading="lazy"
+                decoding="async"
+                fetchpriority="low"
               />
             </button>
             <button class="gallery__item reveal" type="button" data-lightbox-item data-index="2">
@@ -518,6 +570,8 @@
                 src="galleria/18.jpg"
                 alt="Galleria SportsVillage 03"
                 loading="lazy"
+                decoding="async"
+                fetchpriority="low"
               />
             </button>
             <button class="gallery__item reveal" type="button" data-lightbox-item data-index="3">
@@ -525,6 +579,8 @@
                 src="galleria/19.jpg"
                 alt="Galleria SportsVillage 04"
                 loading="lazy"
+                decoding="async"
+                fetchpriority="low"
               />
             </button>
             <button class="gallery__item reveal" type="button" data-lightbox-item data-index="4">
@@ -532,6 +588,8 @@
                 src="galleria/20.jpg"
                 alt="Galleria SportsVillage 05"
                 loading="lazy"
+                decoding="async"
+                fetchpriority="low"
               />
             </button>
             <button class="gallery__item reveal" type="button" data-lightbox-item data-index="5">
@@ -539,6 +597,8 @@
                 src="galleria/21.jpg"
                 alt="Galleria SportsVillage 06"
                 loading="lazy"
+                decoding="async"
+                fetchpriority="low"
               />
             </button>
             <button class="gallery__item reveal" type="button" data-lightbox-item data-index="6">
@@ -546,6 +606,8 @@
                 src="galleria/22.jpg"
                 alt="Galleria SportsVillage 07"
                 loading="lazy"
+                decoding="async"
+                fetchpriority="low"
               />
             </button>
           </div>
@@ -579,7 +641,14 @@
       <div class="container footer__grid">
         <div class="footer__brand">
           <div class="brand brand--footer">
-            <img class="brand__logo brand__logo--footer" src="logotype.png" alt="SportsVillage" />
+            <img
+              class="brand__logo brand__logo--footer"
+              src="logotype.png"
+              alt="SportsVillage"
+              loading="lazy"
+              decoding="async"
+              fetchpriority="low"
+            />
           </div>
           <p class="footer__tagline">Piscina • Bar • Ristorante • Idromassaggio</p>
         </div>
