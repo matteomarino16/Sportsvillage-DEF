@@ -8,12 +8,13 @@
       content="SportsVillage: piscina, relax, sport e bar/ristorante. Dove tornare è naturale."
     />
     <meta name="robots" content="index, follow" />
-    <meta name="theme-color" content="#071733" />
+    <meta name="theme-color" content="#162F90" />
     <meta name="author" content="SportsVillage" />
     <link rel="canonical" href="https://sportsvillage.it/" />
 
     <link rel="preload" as="image" href="pchero.jpg" media="(min-width: 921px)" fetchpriority="high" />
     <link rel="preload" as="image" href="mobilehero.jpg" media="(max-width: 920px)" fetchpriority="high" />
+    <link rel="preload" as="font" href="Forum-Regular.ttf" type="font/ttf" crossorigin />
 
     <link rel="icon" href="favicon.ico" sizes="any" />
     <link rel="icon" type="image/png" href="favicon.png" />
@@ -38,13 +39,6 @@
     />
     <meta name="twitter:image" content="https://sportsvillage.it/pchero.jpg" />
     <title>SportsVillage • Piscina, Bar & Ristorante</title>
-
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;600&family=Syne:wght@600;700&display=swap"
-      rel="stylesheet"
-    />
 
     <link rel="stylesheet" href="style.css" />
 
@@ -174,37 +168,88 @@
 
           <div class="grid grid--services">
             <article class="card glass liquid reveal">
-              <div class="card__icon" aria-hidden="true">🏊</div>
+              <div class="card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M3 19c1.5-1 3-1 4.5 0s3 1 4.5 0 3-1 4.5 0 3 1 4.5 0" />
+                  <path d="M3 15c1.5-1 3-1 4.5 0s3 1 4.5 0 3-1 4.5 0 3 1 4.5 0" />
+                </svg>
+              </div>
               <h3 class="card__title">Piscina</h3>
               <p class="card__text">Spazi puliti, acqua controllata e comfort da resort.</p>
             </article>
 
             <article class="card glass liquid reveal">
-              <div class="card__icon" aria-hidden="true">🍹</div>
+              <div class="card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 3h10l-2 7a4.2 4.2 0 0 1-6 0L7 3Z" />
+                  <path d="M12 10v8" />
+                  <path d="M9 21h6" />
+                </svg>
+              </div>
               <h3 class="card__title">Bar</h3>
               <p class="card__text">Cocktail, caffetteria e snack selezionati per ogni momento.</p>
             </article>
 
             <article class="card glass liquid reveal">
-              <div class="card__icon" aria-hidden="true">🍽️</div>
+              <div class="card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M8 3v8" />
+                  <path d="M6 3v8" />
+                  <path d="M10 3v8" />
+                  <path d="M8 11v10" />
+                  <path d="M16 3v10" />
+                  <path d="M18 3v10" />
+                  <path d="M16 9h2" />
+                  <path d="M17 13v8" />
+                </svg>
+              </div>
               <h3 class="card__title">Ristorante</h3>
               <p class="card__text">Cucina contemporanea, leggera e curata, perfetta dopo lo sport.</p>
             </article>
 
             <article class="card glass liquid reveal">
-              <div class="card__icon" aria-hidden="true">☀️</div>
+              <div class="card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="3.5" />
+                  <path d="M12 2v3" />
+                  <path d="M12 19v3" />
+                  <path d="M2 12h3" />
+                  <path d="M19 12h3" />
+                  <path d="M4.2 4.2l2.1 2.1" />
+                  <path d="M17.7 17.7l2.1 2.1" />
+                  <path d="M19.8 4.2l-2.1 2.1" />
+                  <path d="M6.3 17.7l-2.1 2.1" />
+                </svg>
+              </div>
               <h3 class="card__title">Solarium</h3>
               <p class="card__text">Spazi luminosi e riservati, per rallentare davvero.</p>
             </article>
 
             <article class="card glass liquid reveal">
-              <div class="card__icon" aria-hidden="true">🚿</div>
+              <div class="card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 6a5 5 0 0 1 10 0v1" />
+                  <path d="M17 7H8a2 2 0 0 0-2 2v0" />
+                  <path d="M9 12v1" />
+                  <path d="M12 12v1" />
+                  <path d="M15 12v1" />
+                  <path d="M10 16v1" />
+                  <path d="M14 16v1" />
+                </svg>
+              </div>
               <h3 class="card__title">Spogliatoi</h3>
               <p class="card__text">Docce e aree dedicate, ordine e igiene senza compromessi.</p>
             </article>
 
             <article class="card glass liquid reveal">
-              <div class="card__icon" aria-hidden="true">🫧</div>
+              <div class="card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="9" cy="9" r="2" />
+                  <circle cx="15" cy="8" r="1.6" />
+                  <circle cx="16.5" cy="13" r="2.1" />
+                  <path d="M4 18c2.4-1.4 5.2-1.4 7.6 0s5.2 1.4 7.6 0" />
+                </svg>
+              </div>
               <h3 class="card__title">Idromassaggio</h3>
               <p class="card__text">Una pausa rigenerante: bolle, acqua e relax profondo.</p>
             </article>
@@ -222,167 +267,16 @@
 
           <div class="pricing">
             <div class="pricing__tariffe glass reveal">
-              <div class="pricing__head">
-                <h3 class="pricing__title">Tariffe</h3>
-                <div class="pricing__meta">Adulti • Bambini 4/10</div>
-              </div>
-
-              <div class="pricing-table" role="table" aria-label="Tariffe piscina">
-                <div class="pricing-table__row pricing-table__row--head" role="row">
-                  <div class="pricing-table__cell" role="columnheader">Voce</div>
-                  <div class="pricing-table__cell pricing-table__cell--right" role="columnheader">Adulti</div>
-                  <div class="pricing-table__cell pricing-table__cell--right" role="columnheader">Bambini 4/10</div>
-                </div>
-
-                <div class="pricing-table__row" role="row">
-                  <div class="pricing-table__cell" role="cell">Intera giornata feriale</div>
-                  <div class="pricing-table__cell pricing-table__cell--right" role="cell">€20</div>
-                  <div class="pricing-table__cell pricing-table__cell--right" role="cell">€15</div>
-                </div>
-
-                <div class="pricing-table__row" role="row">
-                  <div class="pricing-table__cell" role="cell">Mezza giornata feriale</div>
-                  <div class="pricing-table__cell pricing-table__cell--right" role="cell">€15</div>
-                  <div class="pricing-table__cell pricing-table__cell--right" role="cell">€10</div>
-                </div>
-
-                <div class="pricing-table__row" role="row">
-                  <div class="pricing-table__cell" role="cell">Ingresso 3 ore feriale</div>
-                  <div class="pricing-table__cell pricing-table__cell--right" role="cell">€10</div>
-                  <div class="pricing-table__cell pricing-table__cell--right" role="cell">€5</div>
-                </div>
-
-                <div class="pricing-table__row" role="row">
-                  <div class="pricing-table__cell" role="cell">Intera giornata prefestivi &amp; festivi</div>
-                  <div class="pricing-table__cell pricing-table__cell--right" role="cell">€25</div>
-                  <div class="pricing-table__cell pricing-table__cell--right" role="cell">€20</div>
-                </div>
-
-                <div class="pricing-table__row" role="row">
-                  <div class="pricing-table__cell" role="cell">Mezza giornata prefestivi &amp; festivi</div>
-                  <div class="pricing-table__cell pricing-table__cell--right" role="cell">€20</div>
-                  <div class="pricing-table__cell pricing-table__cell--right" role="cell">€15</div>
-                </div>
-              </div>
-
-              <a class="btn btn--primary pricing__cta" href="#contatti">Richiedi disponibilità</a>
+              <img class="pricing__media" src="tariffe.jpg" alt="Tariffe" loading="lazy" decoding="async" fetchpriority="low" />
             </div>
 
-            <div class="pricing__abbonamenti reveal">
-              <div class="pricing__head pricing__head--stack">
-                <h3 class="pricing__title">Abbonamenti</h3>
-                <div class="pricing__meta">10 ingressi • solo feriali</div>
-              </div>
-
-              <div class="pricing-cards">
-                <article class="price glass liquid">
-                  <header class="price__head">
-                    <h4 class="price__title">Business</h4>
-                    <div class="price__note">10:00–13:00 • 13:00–16:00 • 16:00–19:00</div>
-                  </header>
-                  <div class="price__duo">
-                    <div class="price__box glass-soft">
-                      <div class="price__box-label">Adulti</div>
-                      <div class="price__box-amount">€90</div>
-                    </div>
-                    <div class="price__box glass-soft">
-                      <div class="price__box-label">Bambini 4/10</div>
-                      <div class="price__box-amount">€45</div>
-                    </div>
-                  </div>
-                  <a class="btn btn--ghost price__cta" href="#contatti">Info</a>
-                </article>
-
-                <article class="price glass liquid">
-                  <header class="price__head">
-                    <h4 class="price__title">Singoli feriali • Mezza giornata</h4>
-                    <div class="price__note">10 ingressi</div>
-                  </header>
-                  <div class="price__duo">
-                    <div class="price__box glass-soft">
-                      <div class="price__box-label">Adulti</div>
-                      <div class="price__box-amount">€120</div>
-                    </div>
-                    <div class="price__box glass-soft">
-                      <div class="price__box-label">Bambini 4/10</div>
-                      <div class="price__box-amount">€80</div>
-                    </div>
-                  </div>
-                  <a class="btn btn--ghost price__cta" href="#contatti">Info</a>
-                </article>
-
-                <article class="price glass liquid">
-                  <header class="price__head">
-                    <h4 class="price__title">Singoli feriali • Intera giornata</h4>
-                    <div class="price__note">10 ingressi</div>
-                  </header>
-                  <div class="price__duo">
-                    <div class="price__box glass-soft">
-                      <div class="price__box-label">Adulti</div>
-                      <div class="price__box-amount">€160</div>
-                    </div>
-                    <div class="price__box glass-soft">
-                      <div class="price__box-label">Bambini 4/10</div>
-                      <div class="price__box-amount">€120</div>
-                    </div>
-                  </div>
-                  <a class="btn btn--ghost price__cta" href="#contatti">Info</a>
-                </article>
-              </div>
+            <div class="pricing__abbonamenti glass reveal">
+              <img class="pricing__media" src="abbonamenti.jpg" alt="Abbonamenti" loading="lazy" decoding="async" fetchpriority="low" />
             </div>
           </div>
 
           <div class="family-pass glass liquid reveal" aria-label="Family club pass">
-            <div class="family-pass__head">
-              <h3 class="family-pass__title">Family Club Pass</h3>
-              <div class="family-pass__meta">10 ingressi • solo feriali</div>
-            </div>
-
-            <div class="family-pass__grid">
-              <article class="family-card glass-soft">
-                <h4 class="family-card__title">2 adulti + 1 bambino</h4>
-                <div class="family-card__prices">
-                  <div class="family-card__price">
-                    <span class="family-card__label">Mezza</span>
-                    <span class="family-card__amount">€220</span>
-                  </div>
-                  <div class="family-card__price">
-                    <span class="family-card__label">Intera</span>
-                    <span class="family-card__amount">€440</span>
-                  </div>
-                </div>
-              </article>
-
-              <article class="family-card glass-soft">
-                <h4 class="family-card__title">2 adulti + 2 bambini</h4>
-                <div class="family-card__prices">
-                  <div class="family-card__price">
-                    <span class="family-card__label">Mezza</span>
-                    <span class="family-card__amount">€280</span>
-                  </div>
-                  <div class="family-card__price">
-                    <span class="family-card__label">Intera</span>
-                    <span class="family-card__amount">€560</span>
-                  </div>
-                </div>
-              </article>
-
-              <article class="family-card glass-soft">
-                <h4 class="family-card__title">2 adulti + 3 bambini</h4>
-                <div class="family-card__prices">
-                  <div class="family-card__price">
-                    <span class="family-card__label">Mezza</span>
-                    <span class="family-card__amount">€340</span>
-                  </div>
-                  <div class="family-card__price">
-                    <span class="family-card__label">Intera</span>
-                    <span class="family-card__amount">€680</span>
-                  </div>
-                </div>
-              </article>
-            </div>
-
-            <a class="btn btn--primary family-pass__cta" href="#contatti">Contattaci</a>
+            <img class="pricing__media" src="conmammaepapa.jpg" alt="Con mamma e papà" loading="lazy" decoding="async" fetchpriority="low" />
           </div>
         </div>
       </section>
